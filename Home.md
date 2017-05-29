@@ -5,30 +5,51 @@
        src="https://scan.coverity.com/projects/5048/badge.svg"/>
 </a>
 
-<p align="center">Post War é um jogo baseado em turnos de estratégia, ele se passa em um mundo pós apocalíptico. O jogo foi desenvolvido na disciplina de Introdução aos Jogos Eletrônicos no segundo semestre de 2013 na Universidade de Brasília Campus Gama pelo grupo bryjstudios.
+<p align="justify">Post War é um jogo baseado em turnos de estratégia, ele se passa em um mundo pós apocalíptico. O jogo foi desenvolvido na disciplina de Introdução aos Jogos Eletrônicos no segundo semestre de 2013 na Universidade de Brasília Campus Gama pelo grupo bryjstudios.
 
 ## Instalação
 
-<p align="center">Para a execução do jogo será necessária a instalação das bibliotecas 
-lSDL lSDL_image lSDL_net lSDL_ttf lSDL_mixer.
+<p align="justify">Para a instalação, abra um terminal e execute os seguintes passos para instalar as seguintes bibliotecas lSDL lSDL_image lSDL_net lSDL_ttf e lSDL_mixer.
 
-Instale o SDL
+Instale o SDL1.2
 - **SDL 1.2**: https://www.libsdl.org/download-1.2.php
 
 Instale o SDL Image
 ```shell
 sudo apt-get install libsdl-image1.2 && libsdl-image1.2-dev
 ```
-```
-```
+
+Instale o SDL Net
+```shell
 sudo apt-get install libsdl-net1.2 && libsdl-net1.2-dev
-libsdl-ttf2.0-0
-libsdl-ttf2.0-0-dev
-sudo apt-get install libsdl-mixer1.2
-sudo apt-get install libsdl-mixer1.2-dev
 ```
 
+Instale o SDL Mixer
+```shell
+sudo apt-get install libsdl-mixer1.2 && libsdl-mixer1.2-dev
+```
 
+Instale o SDL ttf
+```shell
+sudo apt-get install libsdl-ttf2.0-0 && libsdl-ttf2.0-0-dev
+```
+
+## Execução
+
+Digite em um terminal na pasta do projeto
+```shell
+make
+```
+```shell
+./Postwar
+```
+
+* em desenvolvimento
+Para criar um Makefile a partir do cmake, entre na pasta build e digite
+
+```shell
+```shell
+```shell
 
 #### Desenvolvido por bryjstudios
 
