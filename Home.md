@@ -40,50 +40,28 @@ Digite em um terminal na pasta do projeto
 ```shell
 make
 ```
+Execute o jogo
 ```shell
 ./Postwar
 ```
 
-* em desenvolvimento
-Para criar um Makefile a partir do cmake, entre na pasta build e digite
+###### Em desenvolvimento
+Para criar um Makefile a partir do cmake, entre na pasta build e digite:
 
 ```shell
+cmake ..
+```
+Volte a pasta raiz do projeto e execute o Makefile
 ```shell
+make
+```
+
+Execute o jogo
 ```shell
+./Postwar
+```
 
 #### Desenvolvido por bryjstudios
 
 <p align="center"><a href="https://fga.unb.br" target="_blank"><img width="200"src="https://4.bp.blogspot.com/-0aa6fAFnSnA/VzICtBQgciI/AAAAAAAARn4/SxVsQPFNeE0fxkCPVgMWbhd5qIEAYCMbwCLcB/s1600/unb-gama.png"></a>
 </p>
-
-
-
-
-
-
-
-
-
-
-
-## O que é Markdown?
-Segundo seu criador, John Gruber, o Markdown é:
-> Ele é uma ferramenta para converter texto simples em HTML, a partir de códigos
-
-#### Exemplos de Markdown:
-
-- Transformar texto em código:
-
-```python
-from django.views.generic import TemplateView
-```
-- Criar Listas e Tarefas:
-
-- [ ] Tarefa Pendente
-- [x] Tarefa cumprida
- 
-#### Onde se informar mais:
-
-- **Markdown Basics**: https://help.github.com/articles/markdown-basics/
-- **GitHub Flavored Markdown**: https://help.github.com/articles/github-flavored-markdown/
-- **Writing on GitHub**: https://help.github.com/articles/writing-on-github/
