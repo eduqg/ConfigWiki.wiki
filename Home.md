@@ -16,7 +16,7 @@
 
 <p align="justify">O "Onde É? UnB" tem a finalidade de facilitar a localização, via mapa interativo, de algumas das instalações e estabelecimentos do Campus Darcy Ribeiro da UnB. A plataforma web é um serviço de localização dentro do campus que pretende auxiliar os diversos frequentadores da UnB a encontrar edifícios, departamentos e salas.</p>
 
-## Links do Site
+## Links do Site / Deploy Contínuo
 
 * [Site Oficial](https://ondeeunb-prod.herokuapp.com/)
 * [Ambiente de Homologação](https://ondeeunb-dev.herokuapp.com/)
