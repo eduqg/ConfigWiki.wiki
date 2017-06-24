@@ -133,11 +133,12 @@ O projeto OndeÉ?UnB tem como principais features:
 
 * Traçar Rotas
 * Tutorial da aplicação
-* Gerenciamento de Edifícios, Salas, Administradores
+* Gerenciamento de Edifícios, Salas, Administradores e Plantas
 * Compartilhar Localização
 * Visualizar Lanchonetes, Banheiros, Paradas de Ônibus, Bicicletários, Pontos de Informação e Por Satélite.
 * Pesquisas otimizadas com autocomplete
 * Sidebar com informações de Edifícios e Salas
+
 
 ## Documentação do Projeto
 
